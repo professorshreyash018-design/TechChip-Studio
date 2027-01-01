@@ -1,0 +1,179 @@
+
+.tools-page {
+    width: min(1100px, 90%);
+    margin: 70px auto;
+}
+
+.tools-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.tools-heading h1 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    margin: 12px 0;
+}
+
+.tools-heading h1 span {
+    color: #D9FF3A;
+}
+
+.eyebrow {
+    color: #D9FF3A;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.tool-panel {
+    background: #0B1C46;
+    border: 1px solid #233A70;
+    border-radius: 18px;
+    padding: 30px;
+    margin: 25px 0;
+    scroll-margin-top: 100px;
+}
+
+.tool-panel h2 {
+    margin-top: 0;
+    color: #D9FF3A;
+}
+
+.tool-panel input,
+.tool-panel textarea,
+.tool-panel select {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    margin: 15px 0;
+    border: 1px solid #49618E;
+    border-radius: 9px;
+    background: #07132F;
+    color: white;
+    font: inherit;
+    box-sizing: border-box;
+}
+
+.tool-panel textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+.tool-panel button {
+    background: #D9FF3A;
+    color: #04123F;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 17px;
+    margin: 5px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.tool-panel button:hover {
+    background: #c4ed20;
+}
+
+.tool-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+#qrOutput {
+    margin: 25px 0;
+    min-height: 20px;
+}
+
+#qrOutput canvas,
+#qrOutput img {
+    background: white;
+    padding: 12px;
+    border-radius: 10px;
+    max-width: 100%;
+}
+
+#conversionResult {
+    color: #D9FF3A;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+    .tool-panel {
+        padding: 20px;
+    }
+
+    .tool-panel button {
+        margin: 4px 0;
+    }
+}
+
+/* ===== TechChip Studio Tools Header Fix ===== */
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    padding: 20px 5%;
+    min-height: 75px;
+    box-sizing: border-box;
+    background: #ffffff;
+    border-bottom: 1px solid #e5e9f2;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.header .logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    white-space: nowrap;
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: 800;
+    color: #04123F;
+}
+
+.header .logo span {
+    color: #0245EC;
+}
+
+.header nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 28px;
+}
+
+.header nav a {
+    color: #04123F;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: color 0.2s ease;
+}
+
+.header nav a:hover {
+    color: #0245EC;
+}
+
+/* Improve readability inside dark tool cards */
+.tool-panel p {
+    color: #dce5fa;
+    line-height: 1.6;
+}
+
+@media (max-width: 700px) {
+    .header {
+        flex-direction: column;
+        gap: 18px;
+        padding: 18px 5%;
+    }
+
+    .header nav {
+        justify-content: center;
+        gap: 15px 20px;
+    }
+}

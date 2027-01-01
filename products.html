@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#04123F">
+    <link rel="icon" type="image/svg+xml" href="/TechChip-Studio/assets/favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="/TechChip-Studio/assets/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/TechChip-Studio/assets/favicon-16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/TechChip-Studio/assets/apple-touch-icon.png">
+    <link rel="shortcut icon" href="/TechChip-Studio/assets/favicon.ico">
+
+    <title>Our Products | TechChip Studio</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/products.css">
+</head>
+
+<body>
+
+<header class="header products-header">
+    <div class="products-header-inner">
+        <a href="index.html" class="logo products-logo">
+            TechChip<span>Studio</span>
+        </a>
+
+        <nav class="products-nav" aria-label="Main navigation">
+            <a class="products-nav-link" href="index.html">Home</a>
+            <a class="products-nav-link active" href="products.html">Products</a>
+            <a class="products-nav-link" href="pages/tools.html">Free Tools</a>
+            <a class="products-nav-link" href="index.html#about">About</a>
+            <a class="products-nav-link" href="index.html#contact">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<main class="products-container">
+
+    <section class="products-hero">
+        <p class="eyebrow">TECHCHIP DIGITAL PRODUCTS</p>
+
+        <h1>Discover our <span>Products.</span></h1>
+
+        <p>
+            Useful software, applications and digital experiences
+            created by TechChip Studio.
+        </p>
+    </section>
+
+    <section class="products-controls">
+
+        <input
+            type="search"
+            id="productSearch"
+            placeholder="Search products..."
+            aria-label="Search products"
+        >
+
+        <select id="categoryFilter" aria-label="Filter products">
+            <option value="all">All Products</option>
+            <option value="Browser Game">Browser Game</option>
+            <option value="Windows">Windows</option>
+            <option value="Android">Android</option>
+            <option value="Web">Web</option>
+        </select>
+
+    </section>
+
+    <section class="products-grid" id="productsGrid">
+        <p>Loading products...</p>
+    </section>
+
+    <p class="product-count" id="productCount"></p>
+
+</main>
+
+<footer class="products-footer">
+    <p>© <span id="year"></span> TechChip Studio. All rights reserved.</p>
+</footer>
+
+<script src="javascript/products.js" defer></script>
+
+</body>
+</html>

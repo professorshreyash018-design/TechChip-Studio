@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#04123F">
+    <link rel="icon" type="image/svg+xml" href="/TechChip-Studio/assets/favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="/TechChip-Studio/assets/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/TechChip-Studio/assets/favicon-16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/TechChip-Studio/assets/apple-touch-icon.png">
+    <link rel="shortcut icon" href="/TechChip-Studio/assets/favicon.ico">
+
+    <title>Free Tools | TechChip Studio</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/tools.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="../index.html" class="logo">TechChip<span>Studio</span></a>
+    <nav>
+        <a href="../index.html">Home</a>
+        <a href="#qr-generator">QR Generator</a>
+        <a href="#text-formatter">Text Formatter</a>
+        <a href="#unit-converter">Unit Converter</a>
+    </nav>
+</header>
+
+<main class="tools-page">
+    <section class="tools-heading">
+        <p class="eyebrow">FREE ONLINE UTILITIES</p>
+        <h1>Tools that make life <span>easier.</span></h1>
+        <p>Simple, useful and free tools by TechChip Studio.</p>
+    </section>
+
+    <section class="tool-panel" id="qr-generator">
+        <h2>QR Code Generator</h2>
+        <p>Enter text or a website address to generate a QR code.</p>
+
+        <input id="qrInput" type="text" placeholder="Enter text or URL">
+        <button onclick="generateQR()">Generate QR</button>
+        <div id="qrOutput"></div>
+        <button onclick="downloadQR()">Download QR</button>
+    </section>
+
+    <section class="tool-panel" id="text-formatter">
+        <h2>Text Formatter</h2>
+        <p>Quickly format your text.</p>
+
+        <textarea id="textInput" placeholder="Enter your text here..."></textarea>
+
+        <div class="tool-buttons">
+            <button onclick="formatText('upper')">UPPERCASE</button>
+            <button onclick="formatText('lower')">lowercase</button>
+            <button onclick="formatText('title')">Title Case</button>
+            <button onclick="formatText('clean')">Remove Extra Spaces</button>
+            <button onclick="copyText()">Copy Text</button>
+        </div>
+    </section>
+
+    <section class="tool-panel" id="unit-converter">
+        <h2>Unit Converter</h2>
+        <p>Convert common units instantly.</p>
+
+        <input type="number" id="unitValue" placeholder="Enter value">
+
+        <select id="unitType">
+            <option value="km-mi">Kilometres → Miles</option>
+            <option value="mi-km">Miles → Kilometres</option>
+            <option value="kg-lb">Kilograms → Pounds</option>
+            <option value="lb-kg">Pounds → Kilograms</option>
+            <option value="c-f">Celsius → Fahrenheit</option>
+            <option value="f-c">Fahrenheit → Celsius</option>
+        </select>
+
+        <button onclick="convertUnit()">Convert</button>
+        <h3 id="conversionResult">Your result will appear here.</h3>
+    </section>
+</main>
+
+<footer>
+    <p>© <span id="year"></span> TechChip Studio. All rights reserved.</p>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="../javascript/tools.js" defer></script>
+
+</body>
+</html>
